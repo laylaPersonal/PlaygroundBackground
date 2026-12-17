@@ -63,5 +63,5 @@ fun ScrollableTextList(itemsArray: Array<String>) {
 fun GreetingPreview() {
     PlaygroundBackgroundTheme {
         Greeting("Android")
-        ScrollableTextList(arrayOf("cat", "fish", "dog"))    }
+        ScrollableTextList(arrayOf("bird", "fish", "dog"))    }
 }
